@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-20T09:46:39+00:00",
+  "generated_at_utc": "2026-12-21T11:10:07+00:00",
   "test_environment": "GitHub-hosted Ubuntu runner; not an Iranian ISP",
   "method": "Xray tunnel test: start supported outbound, then HTTPS GET to https://www.gstatic.com/generate_204 through local SOCKS5; timeout 7s. Successful tunnel tests only are published.",
   "sources": [
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs",
       "ok": true,
-      "configs_found": 11089
+      "configs_found": 10022
     },
     {
       "source": "https://github.com/xrayfree/free-ssr-ss-v2ray-vpn-clash",
@@ -16,31 +16,31 @@
     {
       "source": "https://github.com/F0rc3Run/F0rc3Run",
       "ok": true,
-      "configs_found": 2333
+      "configs_found": 2328
     },
     {
       "source": "https://github.com/nodesradar/nodesradar-en",
       "ok": true,
-      "configs_found": 28
+      "configs_found": 29
     },
     {
       "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
       "ok": true,
-      "configs_found": 1264
+      "configs_found": 1562
     },
     {
       "source": "https://raw.githubusercontent.com/Created-By/Telegram-Eag1e_YT/main/%40Eag1e_YT",
       "ok": true,
-      "configs_found": 63
+      "configs_found": 57
     }
   ],
-  "unique_configs_found": 7022,
+  "unique_configs_found": 7087,
   "candidate_configs_tested": 100,
-  "tunnel_success_count": 27,
-  "unique_working_endpoints": 26,
+  "tunnel_success_count": 41,
+  "unique_working_endpoints": 40,
   "tested": [
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/top100.txt",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
       "host": "188.114.97.6",
       "port": 443,
       "tunnel_ok": false,
@@ -58,9 +58,45 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "news.microsoft.com",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_80.txt",
+      "host": "sc-thenetherlands1.09vpn.com",
+      "port": 80,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "xray_start_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
+      "host": "66.163.114.106",
       "port": 443,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "https_through_tunnel_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "leviko-ru8202.shopingggg.ir",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 1309.8,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "192.154.254.18",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 254.61,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
+      "host": "official.taipeicitygovernment.chernovtsy.ua",
+      "port": 8443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -68,35 +104,17 @@
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "38.83.113.86",
+      "host": "45.129.133.208",
       "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 287.39,
+      "tunnel_ms": 247.12,
       "http_status": "204",
       "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "422wkl.fans8.xyz",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
     },
     {
       "source": "https://github.com/F0rc3Run/F0rc3Run#Special/Telegram.txt",
       "host": "13.39.231.13",
       "port": 22223,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "104.18.41.190",
-      "port": 8080,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -121,11 +139,11 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "149.7.16.72",
-      "port": 1270,
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "proxy.csctvawtfagent.com",
+      "port": 443,
       "tunnel_ok": true,
-      "tunnel_ms": 674.22,
+      "tunnel_ms": 2899.68,
       "http_status": "204",
       "error": null
     },
@@ -139,17 +157,8 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2053.txt",
-      "host": "51.77.217.70",
-      "port": 2053,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "wallweb-f078.shipzo.tech",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
+      "host": "129.146.190.42",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -158,35 +167,62 @@
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "172.67.145.166",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "152.228.162.19",
-      "port": 80,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "9.247.23.209",
+      "host": "bdc5a0t.lt4.h1clayd.click",
       "port": 443,
       "tunnel_ok": true,
-      "tunnel_ms": 656.07,
+      "tunnel_ms": 4290.32,
       "http_status": "204",
       "error": null
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
-      "host": "146.56.187.1",
-      "port": 8443,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "188.166.81.135",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 493.74,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "163.245.42.56",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 584.11,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/F0rc3Run/F0rc3Run#Best-Results/sub.txt",
+      "host": "172.111.130.6",
+      "port": 11371,
+      "tunnel_ok": true,
+      "tunnel_ms": 709.44,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "45.43.206.170",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 247.63,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "5.161.16.83",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 165.99,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "myweb-production-b72f1c6b.up.railway.app",
+      "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -194,21 +230,21 @@
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "46.105.222.155",
+      "host": "38.64.138.135",
       "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 679.2,
+      "tunnel_ms": 121.31,
       "http_status": "204",
       "error": null
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
-      "host": "199.193.125.72",
-      "port": 443,
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "172.64.150.43",
+      "port": 2052,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
-      "error": "https_through_tunnel_failed"
+      "error": "xray_start_failed"
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
@@ -220,20 +256,29 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "67.220.95.246",
-      "port": 1270,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "104.21.70.228",
+      "port": 443,
       "tunnel_ok": true,
-      "tunnel_ms": 321.36,
+      "tunnel_ms": 2792.75,
       "http_status": "204",
       "error": null
     },
     {
-      "source": "https://github.com/F0rc3Run/F0rc3Run#Best-Results/sub.txt",
-      "host": "168.222.66.15",
-      "port": 11371,
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "57.129.132.223",
+      "port": 80,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "xray_start_failed"
+    },
+    {
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "155.138.156.13",
+      "port": 8443,
       "tunnel_ok": true,
-      "tunnel_ms": 901.81,
+      "tunnel_ms": 3239.85,
       "http_status": "204",
       "error": null
     },
@@ -242,13 +287,13 @@
       "host": "23.238.110.6",
       "port": 443,
       "tunnel_ok": true,
-      "tunnel_ms": 194.88,
+      "tunnel_ms": 239.49,
       "http_status": "204",
       "error": null
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_80.txt",
-      "host": "discord.gg",
+      "host": "::ffff:681f:1025",
       "port": 80,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -257,39 +302,57 @@
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "64.204.147.107",
+      "host": "leviko-nl9796.shopingggg.ir",
       "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 700.65,
+      "tunnel_ms": 664.7,
       "http_status": "204",
       "error": null
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/top100.txt",
-      "host": "nokia.samesung.tr",
-      "port": 8080,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "79.110.54.186",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 229.7,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "91.134.54.237",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 546.43,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/F0rc3Run/F0rc3Run#Best-Results/sub.txt",
+      "host": "84.75.165.24",
+      "port": 11371,
+      "tunnel_ok": true,
+      "tunnel_ms": 652.61,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/F0rc3Run/F0rc3Run#Best-Results/sub.txt",
+      "host": "82.152.192.64",
+      "port": 11371,
+      "tunnel_ok": true,
+      "tunnel_ms": 528.24,
+      "http_status": "204",
+      "error": null
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "tg.riotvpn.eu",
+      "host": "172.67.172.95",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
       "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "172.67.74.10",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2095.txt",
@@ -301,8 +364,17 @@
       "error": "xray_start_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_80.txt",
-      "host": "::ffff:681f:10c5",
+      "source": "https://github.com/F0rc3Run/F0rc3Run#Best-Results/sub.txt",
+      "host": "178.83.114.24",
+      "port": 11371,
+      "tunnel_ok": true,
+      "tunnel_ms": 861.62,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "ov-germany1.09vpn.com",
       "port": 80,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -310,36 +382,27 @@
       "error": "xray_start_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2083.txt",
-      "host": "172.64.150.205",
-      "port": 2083,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "45.43.206.152",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 249.12,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "188.114.96.2",
+      "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "173.232.182.152",
-      "port": 1270,
-      "tunnel_ok": true,
-      "tunnel_ms": 246.98,
-      "http_status": "204",
-      "error": null
-    },
-    {
       "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "172.67.146.84",
-      "port": 2052,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_80.txt",
-      "host": "109.123.237.41",
-      "port": 80,
+      "host": "104.19.255.51",
+      "port": 2083,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -373,22 +436,67 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "151.247.78.71",
-      "port": 1270,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2083.txt",
+      "host": "104.17.145.43",
+      "port": 2083,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "87.242.127.51",
-      "port": 12496,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "45.43.206.89",
+      "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 6653.47,
+      "tunnel_ms": 246.54,
       "http_status": "204",
       "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_80.txt",
+      "host": "discord.gg",
+      "port": 80,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "xray_start_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "5.161.16.83",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 169.33,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "170.114.46.6",
+      "port": 8080,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "xray_start_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "172.67.178.127",
+      "port": 443,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "https_through_tunnel_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "p1real5.greewebservices.ir",
+      "port": 1270,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "https_through_tunnel_failed"
     },
     {
       "source": "https://github.com/F0rc3Run/F0rc3Run#Special/Telegram.txt",
@@ -400,29 +508,20 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "162.251.61.62",
-      "port": 1270,
-      "tunnel_ok": true,
-      "tunnel_ms": 275.94,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
-      "host": "104.18.8.83",
-      "port": 443,
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "172.67.163.124",
+      "port": 2083,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2083.txt",
-      "host": "188.114.99.137",
-      "port": 2083,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "173.232.201.8",
+      "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 993.13,
+      "tunnel_ms": 285.45,
       "http_status": "204",
       "error": null
     },
@@ -430,46 +529,46 @@
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
       "host": "45.43.206.125",
       "port": 1270,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "172.64.150.43",
-      "port": 2052,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
+      "tunnel_ok": true,
+      "tunnel_ms": 251.73,
+      "http_status": "204",
+      "error": null
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "142.202.48.98",
+      "host": "82.153.62.89",
       "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 326.15,
+      "tunnel_ms": 544.67,
       "http_status": "204",
       "error": null
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "172.67.74.177",
+      "host": "82.118.16.187",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 689.84,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "193.151.160.8",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 257.48,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
+      "host": "104.16.183.101",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
       "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "104.16.148.244",
-      "port": 8080,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
     },
     {
       "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
@@ -481,9 +580,9 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "104.18.37.228",
-      "port": 443,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2087.txt",
+      "host": "104.19.214.98",
+      "port": 2087,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -491,8 +590,8 @@
     },
     {
       "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "104.16.148.244",
-      "port": 8080,
+      "host": "104.17.3.81",
+      "port": 80,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -508,8 +607,8 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "104.16.176.44",
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "172.66.47.45",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -518,16 +617,25 @@
     },
     {
       "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "support.zoom.us",
-      "port": 8080,
+      "host": "188.130.233.23",
+      "port": 8506,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
-      "error": "xray_start_failed"
+      "error": "https_through_tunnel_failed"
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "3642abt.pl4.hopnode.icu",
+      "host": "172.67.217.240",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 2741.45,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "188.114.98.0",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -536,25 +644,16 @@
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "18.66.102.11",
+      "host": "multipanel-production-f5dd.up.railway.app",
       "port": 443,
-      "tunnel_ok": true,
-      "tunnel_ms": 861.22,
-      "http_status": "204",
-      "error": null
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "91.98.98.152",
-      "port": 443,
-      "tunnel_ok": true,
-      "tunnel_ms": 757.09,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_80.txt",
-      "host": "sc-thenetherlands1.09vpn.com",
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "57.129.132.223",
       "port": 80,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -562,8 +661,26 @@
       "error": "xray_start_failed"
     },
     {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "216.106.183.18",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 241.84,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1240.txt",
+      "host": "p1real2.greewebservices.ir",
+      "port": 1240,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "https_through_tunnel_failed"
+    },
+    {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "fi1.preghost.ir",
+      "host": "199.232.78.159",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -571,18 +688,36 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2095.txt",
-      "host": "162.159.138.46",
-      "port": 2095,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
+      "host": "104.18.43.174",
+      "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
       "error": "https_through_tunnel_failed"
     },
     {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "31.172.71.141",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 584.38,
+      "http_status": "204",
+      "error": null
+    },
+    {
       "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "gr2.devmixa.ir",
-      "port": 18139,
+      "host": "saas.sin.fan",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 318.23,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "104.18.37.228",
+      "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -607,17 +742,17 @@
       "error": "xray_start_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "104.21.50.10",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "68.67.199.134",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 205.24,
+      "http_status": "204",
+      "error": null
     },
     {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "104.21.93.170",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "cacerts.digicert.com",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -634,9 +769,27 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2083.txt",
-      "host": "162.159.130.234",
-      "port": 2083,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "188.114.99.137",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 2921.92,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
+      "host": "57.129.41.216",
+      "port": 80,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "xray_start_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
+      "host": "146.75.59.186",
+      "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
@@ -644,10 +797,19 @@
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "172.111.130.8",
+      "host": "185.242.5.234",
       "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 847.66,
+      "tunnel_ms": 226.93,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "45.43.192.8",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 334.33,
       "http_status": "204",
       "error": null
     },
@@ -661,11 +823,47 @@
       "error": "xray_start_failed"
     },
     {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "45.145.40.35",
+      "port": 443,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "https_through_tunnel_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "217.119.143.10",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 883.41,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "185.113.10.135",
+      "port": 443,
+      "tunnel_ok": true,
+      "tunnel_ms": 606.79,
+      "http_status": "204",
+      "error": null
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "82.152.192.118",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 511.75,
+      "http_status": "204",
+      "error": null
+    },
+    {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
       "host": "82.152.192.31",
       "port": 1270,
       "tunnel_ok": true,
-      "tunnel_ms": 669.1,
+      "tunnel_ms": 559.74,
       "http_status": "204",
       "error": null
     },
@@ -679,13 +877,22 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "57.129.132.223",
-      "port": 80,
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "104.18.190.52",
+      "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
-      "error": "xray_start_failed"
+      "error": "https_through_tunnel_failed"
+    },
+    {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "89.35.14.33",
+      "port": 443,
+      "tunnel_ok": false,
+      "tunnel_ms": null,
+      "http_status": null,
+      "error": "https_through_tunnel_failed"
     },
     {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
@@ -697,6 +904,15 @@
       "error": "https_through_tunnel_failed"
     },
     {
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "193.108.117.61",
+      "port": 1270,
+      "tunnel_ok": true,
+      "tunnel_ms": 562.27,
+      "http_status": "204",
+      "error": null
+    },
+    {
       "source": "https://github.com/F0rc3Run/F0rc3Run#Special/Telegram.txt",
       "host": "frankfurt.artunnel57.host",
       "port": 443,
@@ -706,89 +922,8 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "185.95.231.156",
-      "port": 443,
-      "tunnel_ok": true,
-      "tunnel_ms": 333.08,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "149.7.16.72",
-      "port": 1270,
-      "tunnel_ok": true,
-      "tunnel_ms": 5678.83,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/F0rc3Run/F0rc3Run#Special/Telegram.txt",
-      "host": "fra.huge-b.com",
-      "port": 2053,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2083.txt",
-      "host": "104.24.9.103",
-      "port": 2083,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "180.131.145.30",
-      "port": 443,
-      "tunnel_ok": true,
-      "tunnel_ms": 181.92,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2087.txt",
-      "host": "172.67.74.10",
-      "port": 2087,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "91.134.35.72",
-      "port": 1270,
-      "tunnel_ok": true,
-      "tunnel_ms": 686.36,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2087.txt",
-      "host": "game.celvixo.ir",
-      "port": 2087,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "162.251.60.11",
-      "port": 1270,
-      "tunnel_ok": true,
-      "tunnel_ms": 275.71,
-      "http_status": "204",
-      "error": null
-    },
-    {
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/trojan.txt",
-      "host": "ipfast.kingmna.com",
+      "host": "209.250.236.93",
       "port": 443,
       "tunnel_ok": false,
       "tunnel_ms": null,
@@ -796,173 +931,54 @@
       "error": "https_through_tunnel_failed"
     },
     {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "178.83.114.44",
-      "port": 1270,
-      "tunnel_ok": true,
-      "tunnel_ms": 717.79,
-      "http_status": "204",
-      "error": null
-    },
-    {
       "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "104.24.0.1",
-      "port": 2052,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_2083.txt",
-      "host": "104.17.138.33",
-      "port": 2083,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_80.txt",
-      "host": "avalpardakht.com",
+      "host": "ov-france1.09vpn.com",
       "port": 80,
       "tunnel_ok": false,
       "tunnel_ms": null,
       "http_status": null,
       "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "ae-tube-01.stre4m.net",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "uae.unixzone.us",
-      "port": 22573,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/F0rc3Run/F0rc3Run#Special/Telegram.txt",
-      "host": "ger.huge-b.com",
-      "port": 2053,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "68.164.173.83",
-      "port": 2083,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "support.zoom.us",
-      "port": 8080,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "xray_start_failed"
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/ss.txt",
-      "host": "185.164.175.81",
-      "port": 19999,
-      "tunnel_ok": true,
-      "tunnel_ms": 562.16,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "176.126.194.17",
-      "port": 1270,
-      "tunnel_ok": true,
-      "tunnel_ms": 194.74,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "104.21.3.99",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "129.146.143.80",
-      "port": 48111,
-      "tunnel_ok": true,
-      "tunnel_ms": 184.18,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "sos.v4.rnpteam.com",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
-    },
-    {
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "23.162.200.198",
-      "port": 18000,
-      "tunnel_ok": true,
-      "tunnel_ms": 264.79,
-      "http_status": "204",
-      "error": null
-    },
-    {
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "opdhly.salamatradio.net",
-      "port": 443,
-      "tunnel_ok": false,
-      "tunnel_ms": null,
-      "http_status": null,
-      "error": "https_through_tunnel_failed"
     }
   ],
   "fastest_tunnel_configs": [
     {
-      "config": "vless://53bda1a6-82d2-44e1-a1fe-47b9065e96bc@180.131.145.30:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=Pq9IZOCAjF_TuwdqVoGTr0pbZkCsMdhLoFb7P0PtjS4&sid=1357c0a9ac12743a&type=tcp&headerType=none#Channel%20id%3A%20%40ShadowProxy66-1193%20%F0%9F%87%BA%F0%9F%87%B8",
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "180.131.145.30",
-      "port": 443,
-      "tunnel_ms": 181.92,
-      "http_status": "204"
-    },
-    {
-      "config": "vmess://eyJ2IjoiMiIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYtODExIPCfh7rwn4e4IiwiYWRkIjoiMTI5LjE0Ni4xNDMuODAiLCJwb3J0IjoiNDgxMTEiLCJpZCI6ImQ0NjAzY2MyLWUwZWUtNDY1MS04M2Y1LTFkYjViNzE2ODE3NyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6IiIsInRscyI6IiJ9",
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "129.146.143.80",
-      "port": 48111,
-      "tunnel_ms": 184.18,
-      "http_status": "204"
-    },
-    {
-      "config": "vmess://eyJhZGQiOiAiMTc2LjEyNi4xOTQuMTciLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HrPCfh6cgR0IgfCBWTUVTUyB8IDUxMSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDIzNzAyMyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogbnVsbCwgInYiOiBudWxsfQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20237023",
+      "config": "vmess://eyJ2IjpudWxsLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEZDOTc4RSIsImFkZCI6IjM4LjY0LjEzOC4xMzUiLCJwb3J0IjoxMjcwLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6bnVsbCwiaG9zdCI6IiIsImFscG4iOm51bGwsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJmcCI6bnVsbCwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEZDOTc4RSJ9",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "176.126.194.17",
+      "host": "38.64.138.135",
       "port": 1270,
-      "tunnel_ms": 194.74,
+      "tunnel_ms": 121.31,
+      "http_status": "204"
+    },
+    {
+      "config": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?security=reality&type=tcp&sni=www.oracle.com&fp=chrome&sid=bec997b2f7&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&encryption=none#hamedp71%3A%3A%F0%9F%87%BA%F0%9F%87%B8",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
+      "host": "5.161.16.83",
+      "port": 443,
+      "tunnel_ms": 165.99,
+      "http_status": "204"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiAiNjguNjcuMTk5LjEzNCIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCAzODQiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiAxMjAzMjIiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20120322",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "68.67.199.134",
+      "port": 1270,
+      "tunnel_ms": 205.24,
+      "http_status": "204"
+    },
+    {
+      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDI1MTAwOSIsICJhZGQiOiAiMTg1LjI0Mi41LjIzNCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIvCfh7rwn4e4IFVTIDU1In0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20251009",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "185.242.5.234",
+      "port": 1270,
+      "tunnel_ms": 226.93,
+      "http_status": "204"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiI3OS4xMTAuNTQuMTg2IiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMjM3RDNDIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDIzN0QzQyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "79.110.54.186",
+      "port": 1270,
+      "tunnel_ms": 229.7,
       "http_status": "204"
     },
     {
@@ -970,95 +986,79 @@
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
       "host": "23.238.110.6",
       "port": 443,
-      "tunnel_ms": 194.88,
+      "tunnel_ms": 239.49,
       "http_status": "204"
     },
     {
-      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDU5MTM0OSIsICJhZGQiOiAiMTczLjIzMi4xODIuMTUyIiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogIiIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIvCfh7rwn4e4IFVTIDM5In0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20591349",
+      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDU5MjQzOSIsICJhZGQiOiAiMjE2LjEwNi4xODMuMTgiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICLwn4e68J+HuCBVUyA0NzAifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20592439",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "173.232.182.152",
+      "host": "216.106.183.18",
       "port": 1270,
-      "tunnel_ms": 246.98,
+      "tunnel_ms": 241.84,
       "http_status": "204"
     },
     {
-      "config": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxODAwMCIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYtMjUxIPCfh6jwn4emIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "23.162.200.198",
-      "port": 18000,
-      "tunnel_ms": 264.79,
-      "http_status": "204"
-    },
-    {
-      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDY0Njc4NSIsICJhZGQiOiAiMTYyLjI1MS42MC4xMSIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIvCfh7rwn4e4IFVTIDEyIn0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20646785",
+      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDk0NTMzMSIsICJhZGQiOiAiNDUuNDMuMjA2Ljg5IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogInhtZmhscHkuY29tIiwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAi8J+HuvCfh7ggVVMgMzgifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20945331",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "162.251.60.11",
+      "host": "45.43.206.89",
       "port": 1270,
-      "tunnel_ms": 275.71,
+      "tunnel_ms": 246.54,
       "http_status": "204"
     },
     {
-      "config": "vmess://eyJhZGQiOiIxNjIuMjUxLjYxLjYyIiwiYWlkIjoiMCIsImFscG4iOm51bGwsImZwIjpudWxsLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgMUNBNzBFIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoxMjcwLCJwcyI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IDFDQTcwRSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOm51bGwsInYiOm51bGx9",
+      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDMyMjM5NiIsICJhZGQiOiAiNDUuMTI5LjEzMy4yMDgiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiBudWxsLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiBudWxsLCAibmFtZSI6ICLwn4e68J+HuCBVUyA0ODcifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20322396",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "162.251.61.62",
+      "host": "45.129.133.208",
       "port": 1270,
-      "tunnel_ms": 275.94,
+      "tunnel_ms": 247.12,
       "http_status": "204"
     },
     {
-      "config": "vmess://eyJhZGQiOiAiMzguODMuMTEzLjg2IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDY2Njg3MSIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCA3MzkiLCAic2N5IjogImF1dG8ifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20666871",
+      "config": "vmess://eyJhZGQiOiAiNDUuNDMuMjA2LjE3MCIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCAzMjYiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiA5MTE2OTYiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20911696",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "38.83.113.86",
+      "host": "45.43.206.170",
       "port": 1270,
-      "tunnel_ms": 287.39,
+      "tunnel_ms": 247.63,
       "http_status": "204"
     },
     {
-      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDUzODY4MCIsICJhZGQiOiAiNjcuMjIwLjk1LjI0NiIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIvCfh7rwn4e4IFVTIDQ0In0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20538680",
+      "config": "vmess://eyJhZGQiOiAiNDUuNDMuMjA2LjE1MiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HuvCfh7ggVVMgfCBWTUVTUyB8IDMyMyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMjcwLCAicHMiOiAi8J+Ps++4jyBTaGF0YWtWUE4gNzI4NDI2IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20728426",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "67.220.95.246",
+      "host": "45.43.206.152",
       "port": 1270,
-      "tunnel_ms": 321.36,
+      "tunnel_ms": 249.12,
       "http_status": "204"
     },
     {
-      "config": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7hVU180X0BTdXJmYm9hcmR2MnJheSIsICJhZGQiOiAiMTQyLjIwMi40OC45OCIsICJwb3J0IjogMTI3MCwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9",
+      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDUyMDQ2MSIsICJhZGQiOiAiNDUuNDMuMjA2LjEyNSIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIvCfh7rwn4e4IFVTIDcwIn0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20520461",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "142.202.48.98",
+      "host": "45.43.206.125",
       "port": 1270,
-      "tunnel_ms": 326.15,
+      "tunnel_ms": 251.73,
       "http_status": "204"
     },
     {
-      "config": "vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=Telegram-Leviko_v2ray&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#Channel%20id%3A%20%40ShadowProxy66-295%20%F0%9F%87%BA%F0%9F%87%B8",
-      "source": "https://sub.shadowproxy66.workers.dev/sub/736218dc-3cdf-4e93-bb5b-1d726418e43e",
-      "host": "185.95.231.156",
-      "port": 443,
-      "tunnel_ms": 333.08,
-      "http_status": "204"
-    },
-    {
-      "config": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@185.164.175.81:19999#🇩🇪All³",
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/ss.txt",
-      "host": "185.164.175.81",
-      "port": 19999,
-      "tunnel_ms": 562.16,
-      "http_status": "204"
-    },
-    {
-      "config": "vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@9.247.23.209:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=mother-earth.fyi&fp=chrome&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=tcp&headerType=none#hamedp71%3A%3A%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F",
-      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_443.txt",
-      "host": "9.247.23.209",
-      "port": 443,
-      "tunnel_ms": 656.07,
-      "http_status": "204"
-    },
-    {
-      "config": "vmess://eyJ2IjoiMiIsInBzIjoiQkUg8J+Hp/Cfh6ogfCBAUmF5ZGlrYWx4IHwgM0EzMTJDIiwiYWRkIjoiODIuMTUyLjE5Mi4zMSIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9",
+      "config": "vmess://eyJhZGQiOiAiMTkyLjE1NC4yNTQuMTgiLCAiYWlkIjogIjAiLCAiYWxwbiI6IG51bGwsICJmcCI6IG51bGwsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HuvCfh7ggVVMgfCBWTUVTUyB8IDIzNCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDU0ODQ2NCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogbnVsbCwgInYiOiBudWxsfQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20548464",
       "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
-      "host": "82.152.192.31",
+      "host": "192.154.254.18",
       "port": 1270,
-      "tunnel_ms": 669.1,
+      "tunnel_ms": 254.61,
+      "http_status": "204"
+    },
+    {
+      "config": "vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDIzMzkxNCIsICJhZGQiOiAiMTkzLjE1MS4xNjAuOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6IG51bGwsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIvCfh6jwn4e/IENaIDE2In0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20233914",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "193.151.160.8",
+      "port": 1270,
+      "tunnel_ms": 257.48,
+      "http_status": "204"
+    },
+    {
+      "config": "vmess://eyJhZGQiOiAiMTczLjIzMi4yMDEuOCIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCAxNjEiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiA1ODgxMTUiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0=#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20588115",
+      "source": "https://github.com/hamedcode/port-based-v2ray-configs#sub/port_1270.txt",
+      "host": "173.232.201.8",
+      "port": 1270,
+      "tunnel_ms": 285.45,
       "http_status": "204"
     }
   ],
